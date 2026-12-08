@@ -1,0 +1,17 @@
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "print-run-field-ownership"
+description = "Print Run Field Ownership"
+version = "0.1.0"
+readme = "README.md"
+requires-python = ">=3.12,<3.13"
+
+[project.scripts]
+print-run-field-ownership = "print_run_field_ownership:main"
+
+[tool.setuptools]
+package-dir = {"" = "src"}
+py-modules = ["print_run_field_ownership"]
